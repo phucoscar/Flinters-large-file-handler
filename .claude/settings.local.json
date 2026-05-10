@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn -q clean package -DskipTests)",
+      "Bash(\"/c/Program Files/apache-maven-3.6.1/bin/mvn\" -q clean package -DskipTests)",
+      "Bash(python -c ':*)",
+      "Bash(where python:*)",
+      "Bash(where py:*)",
+      "Bash(java -jar target/large-file-handler.jar ad_data.csv .)",
+      "Bash(mkdir -p result)",
+      "Bash(mv top10_ctr.csv top10_cpa.csv result/)"
+    ]
+  }
+}
