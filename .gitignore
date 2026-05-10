@@ -40,3 +40,7 @@ build/
 
 ### Large data files ###
 ad_data.csv
+
+### IDE and AI assistant ###
+.claude/
+.idea/
